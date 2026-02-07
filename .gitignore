@@ -1,0 +1,15 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configurações de Editor
+.vscode/
+.idea/
+
+# Dados e Cache de Mapas (caso você use uma pasta data)
+data/

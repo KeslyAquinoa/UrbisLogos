@@ -1,0 +1,14 @@
+# Gráficos e Interface
+pygame>=2.5.0
+
+# Manipulação de Mapas (O coração do projeto)
+osmnx>=1.9.0
+geopandas>=0.14.0
+
+# Estrutura de Grafos e Algoritmos
+networkx>=3.0
+
+# Dependências de Dados (Essenciais para o OSMnx e Nodes/Edges)
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
